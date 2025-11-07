@@ -1,0 +1,8 @@
+[build]
+  command = "cd SkillLink/frontend && npm run build"
+  publish = "SkillLink/frontend/dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
